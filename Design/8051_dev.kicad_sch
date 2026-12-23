@@ -1,0 +1,106 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0f43f419-44b9-4d66-af3f-4b442c0adb6c")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 35.814 34.798)
+		(size 74.676 24.892)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5610d9d0-31cc-40d3-91f0-78da79cef074")
+		(property "Sheetname" "atmega328p_section"
+			(at 35.814 34.0864 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "atmega328p_section.kicad_sch"
+			(at 35.814 60.2746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "8051_dev"
+				(path "/0f43f419-44b9-4d66-af3f-4b442c0adb6c"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 160.274 34.798)
+		(size 75.946 24.892)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "612aa6b6-2ae9-4176-a650-1c1313e52a97")
+		(property "Sheetname" "AT89S52_section"
+			(at 160.274 34.0864 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "AT89S52_section.kicad_sch"
+			(at 160.274 60.2746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "8051_dev"
+				(path "/0f43f419-44b9-4d66-af3f-4b442c0adb6c"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
